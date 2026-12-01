@@ -49,6 +49,6 @@ const a = 12; // we have to initilize we any value and we can't change its value
    let a = 20; 
    insie value hogi 20 outsie 10 
    }
-
+   
 
 */
