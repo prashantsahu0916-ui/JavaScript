@@ -1,0 +1,41 @@
+/* Universal Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* HTML & Body */
+html, body {
+    width: 100%;
+    height: 100%;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+}
+main {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(255, 255, 255);
+    
+}
+button {
+    padding: 10px 30px;
+    font-size: 18px;
+    cursor: pointer;
+    background-color: crimson;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: 500;
+    z-index: 1;
+     position: relative;
+
+}
+button:active {
+    scale: 0.95;
+}
