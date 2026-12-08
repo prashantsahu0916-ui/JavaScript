@@ -1,0 +1,54 @@
+/* Universal Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* HTML & Body */
+html, body {
+    width: 100%;
+    height: 100%;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+.card{
+    width: 700px;
+    height: 900px;
+    background-color: white;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    overflow: hidden;
+
+}
+.card img{
+    object-fit: cover;
+    border-radius: 20px;
+    margin: 20px;
+
+
+}
+.card h1{
+    font-size: 70px;
+}
+.card i{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    font-size: 120px;
+    background: url(https://t4.ftcdn.net/jpg/06/55/50/69/360_F_655506911_1p13PsGKM93SuCePkLUcd75TW1Bzu4jg.jpg);
+    background-size: cover;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    transform: translate(-50%, -50%) scale(0) rotate(-60deg); 
+    transition: all cubic-bezier(.65,1,.77,1.44) 0.4s;
+    opacity: 0;
+}

@@ -1,0 +1,79 @@
+/* Universal Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* HTML & Body */
+html, body {
+    width: 100%;
+    height: 100%;
+}
+ body{
+    background: linear-gradient(lightblue , blue);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+ }
+ .card{
+    height: 350px;
+    width: 270px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    
+ }
+ .img{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    overflow: hidden;
+    
+ }
+ .img img{
+    padding: 10px;
+    height: 180px;
+    width: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+
+   
+ }
+ h1{
+    font-weight: bold;
+    color: black;
+ }
+ h2{
+    font-weight: bold;
+    color: rgb(209, 8, 8);
+ }
+ .bottom{
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+ }
+ button{
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    font-size: 400;
+ }
+ #remove{
+    font-weight: bold;
+    color: black;
+    background-color: rgba(224, 216, 216, 0.849);
+
+ }
+  #add{
+    font-weight: bold;
+    color: white;
+    background-color: rgb(98, 150, 117);
+
+ }
+ button:active{
+   scale: 0.96;
+ }
