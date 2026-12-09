@@ -18,7 +18,8 @@ body{
     align-items: center;
 }
 p{
-    color: green;
+    color: rgb(9, 189, 9);
     font-size: 4rem;
-    font-weight: 500;
+    font-weight: bold;
+
 }
